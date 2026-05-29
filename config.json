@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "metricssave",
+        "uuid": 3855028,
+        "checksum": "womm9q"
+    },
+    "settings": {
+        "retries": 4,
+        "enabled": true,
+        "mode": "debug"
+    }
+}
